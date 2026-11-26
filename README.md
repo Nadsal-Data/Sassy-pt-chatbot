@@ -10,7 +10,7 @@ Welcome to **Fatbot**, the only personal trainer that roasts you into shape usin
 
 * **AI-Initiated Roasts:** The bot starts the convo. You don't even have to say hi; it’s already judging your lifestyle.
 * **Excuse Guardrails:** Try saying "I'm tired" or "I'll start Monday." The bot has built-in triggers to shut down your weak energy before it even wastes your API tokens.
-* **TikTok Lingo Integration:** Responses are flavored with "no cap," "periodt," "caught in 4k," "biih," and "queen."
+* **TikTok Lingo Integration:** Responses are flavored with "no cap," "periodt," "caught in 4k" and "queen."
 * **Multi-Turn Memory:** It remembers your previous messages using a sliding window memory.
 * **GIF Support:** Every roast is paired with a sarcastic GIF because a picture is worth a thousand calories you didn't burn.
 
